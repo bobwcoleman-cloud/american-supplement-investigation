@@ -164,6 +164,10 @@
         var introEl = document.getElementById('investigation-intro');
         if (introEl) introEl.textContent = 'AI research request from SuppleFacts (no NIH label was found for this product) — the AI will look it up on the web. Check what it says against the bottle:';
       }
+      if (params.get('mode') === 'page100') {
+        var intro2 = document.getElementById('investigation-intro');
+        if (intro2) intro2.textContent = 'Research request from The $100 Supplement Question. Paste it into an AI that can search the web, then check what it says against the bottle:';
+      }
       promptEl.value = prompt;
       section.style.display = 'block';
       if (!labelUrl) section.scrollIntoView({ behavior: 'smooth' });
